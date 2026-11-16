@@ -21,7 +21,6 @@ Anyway pony town fyi:
 
 -I don't moot. I usually friends people that I talk to daily or on occassions. I have a special spot for my disabled fuckers and patiently waits until they're abled and mentally ready 
 
--Chronically lacking passion and stick onto interest difficulties translating: I avoid listen to one's yaps for too long. I'd like to get into things by myself
 
 ![](https://i.pinimg.com/originals/a4/cc/13/a4cc13ef50ae2ddd60cfe7f4ef6f16ad.gif)
 
