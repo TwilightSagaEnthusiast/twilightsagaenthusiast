@@ -1,6 +1,11 @@
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsqn0-8u-ypK1Ci4ZqBVAI992PvYkpspLvtmHWUTtWlXfvxLPux7Fe3rU&s=10" width=500>
-
+<p align="center">
 Yeah I aint plan to make this stuff fancy
+<p/>
+
+<p align="center">
+  <img src="https://i.pinimg.com/1200x/b7/f7/96/b7f79607318871039691f764c3c53003.jpg" width="266" />
+</p>
+
 
 Anyway pony town fyi: 
 
