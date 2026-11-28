@@ -1,39 +1,28 @@
 <p align="center">
-Yeah I aint plan to make this stuff fancy
-<p/>
-
-<p align="center">
-  <img src="https://i.pinimg.com/1200x/b7/f7/96/b7f79607318871039691f764c3c53003.jpg" width="266" />
+  <img src="https://64.media.tumblr.com/1144be12cae9ffda1459ec62f160feed/853d8a776acdb060-55/s2048x3072/5eb77bd6f3b44d609b15242874ecce1c5bd0f7bb.pnj" />
 </p>
 
 
-Anyway pony town fyi: 
 
--Rarely C+H i dont sit still unless its about chatting; sometimes i stand in the way offtab scrolling otherwise i'd rather go offline
+<p align="center">
+dahlia  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
+<p/>
 
--If to catch me it's best to whisper. I'm a free spirit you know!
+***
+<p align="center">
+  <img src="https://64.media.tumblr.com/910bc50bc8800f4d9331243d1b92e1b6/7e82f18d359885a2-37/s400x600/7922364460b15a7b42cf145b905d63fcdfda9734.gifv" />
+</p>
 
--No DNI because world is big its not like I walk into strange individuals everyday and if I do I'd execute right on where you standin
+fyi: 
 
--Beware of me because I'm the type of #notreadallthat so you better be talk me about yourself my face then I be listening. I don't int first if you have a lot for me to read
+-no DNI because world is big its not like I walk into strange individuals everyday and if I do I'd execute right on where you standin
+
+-beware of me because I'm the type of #notreadallthat so you better be talk me about yourself my face then I be listening. I don't int first if you have a lot for me to read
 
 -I welcome all my hoes who welcomes me
 
 -I don't moot. I usually friends people that I talk to daily or on occassions. I have a special spot for my disabled fuckers and patiently waits until they're abled and mentally ready 
 
-
-![](https://i.pinimg.com/originals/a4/cc/13/a4cc13ef50ae2ddd60cfe7f4ef6f16ad.gif)
-
-***
-
-<p align="center">
-  Current reads and watch:
-
-  All the young dudes, Rick and Morty
-  
-</p>
-
-<p align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjo_9cQXhtPeEeLIdqxgjJad-Fs2bUkfBAawIFOQxzEuZbjyR-rG_X0dQ&s=10" width="200">
+-I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you and you will always be loved
 
 </p>
