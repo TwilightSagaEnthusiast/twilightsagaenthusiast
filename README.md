@@ -25,6 +25,6 @@ fyi:
 
 -I don't moot. I usually friends people that I talk to daily or on occassions. I have a special spot for my disabled fuckers and patiently waits until they're abled and mentally ready 
 
--I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you and you bbys will always be loved
+-I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you bbys and you will always be loved
 
 </p>
