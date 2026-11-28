@@ -6,6 +6,8 @@
 
 <p align="center">
 dahlia  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
+
+
 <p/>
 
 ***
@@ -23,6 +25,6 @@ fyi:
 
 -I don't moot. I usually friends people that I talk to daily or on occassions. I have a special spot for my disabled fuckers and patiently waits until they're abled and mentally ready 
 
--I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you and you will always be loved
+-I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you and you bbys will always be loved
 
 </p>
