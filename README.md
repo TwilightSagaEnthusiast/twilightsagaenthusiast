@@ -12,7 +12,7 @@ dahlia  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/
 
 ***
 <p align="center">
-  <img src="https://64.media.tumblr.com/910bc50bc8800f4d9331243d1b92e1b6/7e82f18d359885a2-37/s400x600/7922364460b15a7b42cf145b905d63fcdfda9734.gifv" />
+  <img src="https://64.media.tumblr.com/ea07771609ed628d305ea621d5c3cf16/cdeecfedce834bea-14/s1280x1920/e1e1b192f9ceb7ee068aa1a41d0641ea930048dd.gifv" />
 </p>
 
 fyi: 
