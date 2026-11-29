@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://64.media.tumblr.com/1144be12cae9ffda1459ec62f160feed/853d8a776acdb060-55/s2048x3072/5eb77bd6f3b44d609b15242874ecce1c5bd0f7bb.pnj" />
+  <img src="https://64.media.tumblr.com/804eaf9b06e73d7b272c6668d8a10397/26f9e526abb7f4e2-67/s1280x1920/0a0c953c1e3ac66319042aa1a7a8d1ff424aa2b0.gifv" />
 </p>
 
 
@@ -10,12 +10,12 @@
 
 <p/>
 
-***
+
 <p align="center">
-  <img src="https://64.media.tumblr.com/ea07771609ed628d305ea621d5c3cf16/cdeecfedce834bea-14/s1280x1920/e1e1b192f9ceb7ee068aa1a41d0641ea930048dd.gifv" />
+  <img src="https://64.media.tumblr.com/9ec99b3a0b93b31a68ce45153a05016c/3cc56e45857c61a6-ad/s1280x1920/1f5e88f3804b74039e5d19b9e561a8adc3b53074.jpg" />
 </p>
 
-<img src="https://64.media.tumblr.com/5b2670fb7bcb2f6f10b00715612b7183/e87c2f243ba651e5-70/s2048x3072/9e617a193c0fde17004493a1e40676843c3cb09a.pnj">
+## 𝔾𝔼ℕ𝔼ℝ𝔸𝕃 𝕀ℕ𝔽𝕆:
 
 -no DNI because world is big its not like I walk into strange individuals everyday and if I do I'd execute right on where you standin
 
@@ -29,10 +29,10 @@
 
 </p>
 
-<img src="https://64.media.tumblr.com/4e3960416c3960439fda7c745bf8fcfa/e87c2f243ba651e5-d4/s2048x3072/bcf37d9b0143229e9c5b1231defd59d5e3c06b2a.pnj">
+## 𝕊ℍ𝕆𝕎𝕊, 𝔹𝕆𝕆𝕂𝕊 & 𝔾𝔸𝕄𝔼𝕊:
 
 the hunger games, mcga, atyd, tgaa, twst, 
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/e3f7d75f54309b7a6e800db7f5f20ec1/853d8a776acdb060-fa/s2048x3072/ff3ea41adad8f1cafaf8d33f00c0a977252f52b7.pnj" />
+  <img src="https://64.media.tumblr.com/72f73d6f23cecb0394aa23698c6fe37b/26f9e526abb7f4e2-eb/s1280x1920/28838c85801c07fbff831ff504ea14f6ae01b1e2.gifv">
 </p>
