@@ -1,19 +1,19 @@
+
+
+
+
+
+
+
 <p align="center">
-  <img src="https://64.media.tumblr.com/804eaf9b06e73d7b272c6668d8a10397/26f9e526abb7f4e2-67/s1280x1920/0a0c953c1e3ac66319042aa1a7a8d1ff424aa2b0.gifv" />
+  <img src="https://64.media.tumblr.com/9ec99b3a0b93b31a68ce45153a05016c/3cc56e45857c61a6-ad/s1280x1920/1f5e88f3804b74039e5d19b9e561a8adc3b53074.jpg" />
 </p>
-
-
 
 <p align="center">
 #09 . she / her  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
 
 
 <p/>
-
-
-<p align="center">
-  <img src="https://64.media.tumblr.com/9ec99b3a0b93b31a68ce45153a05016c/3cc56e45857c61a6-ad/s1280x1920/1f5e88f3804b74039e5d19b9e561a8adc3b53074.jpg" />
-</p>
 
 ## 𝔾𝔼ℕ𝔼ℝ𝔸𝕃 𝕀ℕ𝔽𝕆:
 
