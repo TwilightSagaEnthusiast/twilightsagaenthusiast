@@ -31,7 +31,7 @@
 
 <img src="https://64.media.tumblr.com/4e3960416c3960439fda7c745bf8fcfa/e87c2f243ba651e5-d4/s2048x3072/bcf37d9b0143229e9c5b1231defd59d5e3c06b2a.pnj">
 
-the hunger games, mcga, atyd, tgaa, twst, gntm
+the hunger games, mcga, atyd, tgaa, twst, 
 
 <p align="center">
   <img src="https://64.media.tumblr.com/e3f7d75f54309b7a6e800db7f5f20ec1/853d8a776acdb060-fa/s2048x3072/ff3ea41adad8f1cafaf8d33f00c0a977252f52b7.pnj" />
