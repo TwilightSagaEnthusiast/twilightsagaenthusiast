@@ -31,7 +31,7 @@
 
 ## 𝕊ℍ𝕆𝕎𝕊, 𝔹𝕆𝕆𝕂𝕊 & 𝔾𝔸𝕄𝔼𝕊:
 
-the hunger games, mcga, atyd, tgaa, twst, 
+the hunger games, mcga, atyd, tgaa, twst, dsvn camp
 
 <p align="center">
   <img src="https://64.media.tumblr.com/72f73d6f23cecb0394aa23698c6fe37b/26f9e526abb7f4e2-eb/s1280x1920/28838c85801c07fbff831ff504ea14f6ae01b1e2.gifv">
