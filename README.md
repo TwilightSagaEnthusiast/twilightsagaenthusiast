@@ -5,34 +5,29 @@
 
 
 
-<p align="center">
-  <img src="https://64.media.tumblr.com/9ec99b3a0b93b31a68ce45153a05016c/3cc56e45857c61a6-ad/s1280x1920/1f5e88f3804b74039e5d19b9e561a8adc3b53074.jpg" />
-</p>
+<img align="left" width="211" src="https://i.pinimg.com/1200x/4f/29/3b/4f293b18dd470de8f7009730d817bf42.jpg">
+
+### general infos:
+
+; no dni i execute right on spot
+
+; beware of me, i'm the type of #notreadallthat so you should speak to me of yourself. i don't int first if you have a lot of informations and cautions awaits me
+
+; i don't moot, i friends people that i talk to daily or on occassions. i have a special spot for my disabled fuckers and patiently waits until they're mentally stable and ready
+
+; i welcome all my babes who welcomes me
+
+; i tend to avoid autistic individuals because of my personal life situation. don't take it to heart if you are one, i love you bbys and you'll always be loved <3
+<br clear="left"/>
+
+### of me:
+
+<img align="right" width="180" src="https://i.pinimg.com/1200x/2f/08/ea/2f08ea1671c6e8bf917aa9f6d4f37344.jpg">
 
 <p align="center">
-#09 . she / her  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
-
-
-<p/>
-
-## 𝔾𝔼ℕ𝔼ℝ𝔸𝕃 𝕀ℕ𝔽𝕆:
-
--no DNI because world is big its not like I walk into strange individuals everyday and if I do I'd execute right on where you standin
-
--beware of me because I'm the type of #notreadallthat so you better be talk me about yourself my face then I be listening. I don't int first if you have a lot for me to read
-
--I welcome all my hoes who welcomes me
-
--I don't moot. I usually friends people that I talk to daily or on occassions. I have a special spot for my disabled fuckers and patiently waits until they're abled and mentally ready 
-
--I tend to avoid autist individuals because of my life situasion, but don't take it to heart if you're one, I love you bbys and you will always be loved
-
-</p>
-
-## 𝕊ℍ𝕆𝕎𝕊, 𝔹𝕆𝕆𝕂𝕊 & 𝔾𝔸𝕄𝔼𝕊:
-
-the hunger games, mcga, atyd, tgaa, twst, dsvn camp
+my name is dahlia, i go with lia . 
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/72f73d6f23cecb0394aa23698c6fe37b/26f9e526abb7f4e2-eb/s1280x1920/28838c85801c07fbff831ff504ea14f6ae01b1e2.gifv">
-</p>
+  #09 . she / her  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
+
+<img src="https://64.media.tumblr.com/30f64157267ab64516a7f4c389cec6ff/d71baa0e92f968d5-7a/s500x750/0055ee2b7fd6528ca6ec104840938043818128b2.gifv" width="400">
