@@ -3,7 +3,7 @@
 
 
 
-<img align="left" width="211" src="https://i.pinimg.com/1200x/4f/29/3b/4f293b18dd470de8f7009730d817bf42.jpg">
+<img align="left" width="211" src="https://i.pinimg.com/1200x/12/44/04/1244041fb7b76b589b37010b630c9c76.jpg">
 
 ### general infos:
 
@@ -20,16 +20,20 @@
 
 ### of me:
 
-<img align="right" width="180" src="https://i.pinimg.com/1200x/2f/08/ea/2f08ea1671c6e8bf917aa9f6d4f37344.jpg">
+<img align="right" width="180" src="https://i.pinimg.com/1200x/96/5d/63/965d63c846dcab4e9d8c5d9e50d715a9.jpg">
 
 <p align="center">
 my name is dahlia, i go with lia . 
 
 <p align="center">
-  #09 . she / her  . . cisgirl + panromantic lesbian <img src="https://64.media.tumblr.com/546a1d36987a688c9b0d2bc9fce427fb/7516a244d8504961-a9/s75x75_c1/5b4d08c03c9335544dbf55116d3be7579a31d45b.gifv"> ,, . enfp ~ adhd
+  #she / her  . . cisgirl <img src="https://64.media.tumblr.com/3c40c305ab62ba8dba1da2e857ca1d3e/460d5283906ade8f-dd/s2048x3072/8a7052aa9e1b04ef19d121e07fbb735f4719b331.gifv" width="20"> ,, . enfp ~ adhd
 
-<img src="https://64.media.tumblr.com/30f64157267ab64516a7f4c389cec6ff/d71baa0e92f968d5-7a/s500x750/0055ee2b7fd6528ca6ec104840938043818128b2.gifv" width="400">
+  i suffer with deepl and submerged boredom of no matter how many things i do, perhaps dozens, in a day, i wouldn't feel fulfilled.
+</p>
 
+<p align="center">
+<img src="https://64.media.tumblr.com/54b20ecc854f22de643dccc8065a9ec4/1a205c7ae82b5d72-cb/s400x600/58c35fed9b274791a92f9fd9661ca1411dad3291.gifv" width="300">
+</p>
 
 
 <p align="center">
