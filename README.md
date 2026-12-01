@@ -26,7 +26,7 @@
 my name is dahlia, i go with lia . 
 
 <p align="center">
-  #she / her  . . cisgirl <img src="https://64.media.tumblr.com/3c40c305ab62ba8dba1da2e857ca1d3e/460d5283906ade8f-dd/s2048x3072/8a7052aa9e1b04ef19d121e07fbb735f4719b331.gifv" width="20"> ,, . enfp ~ adhd
+  #she / her  . . cisgirl <img src="https://64.media.tumblr.com/3c40c305ab62ba8dba1da2e857ca1d3e/460d5283906ade8f-dd/s2048x3072/8a7052aa9e1b04ef19d121e07fbb735f4719b331.gifv" width="30"> ,, . enfp ~ adhd
 
   i suffer with deepl and submerged boredom of no matter how many things i do, perhaps dozens, in a day, i wouldn't feel fulfilled.
 </p>
