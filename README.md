@@ -1,5 +1,7 @@
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fairestone&color=blueviolet&style=for-the-badge&label=hot-girls" />
+</p>
 
 
 
@@ -36,7 +38,5 @@ my name is dahlia, i go with lia .
 </p>
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fairestone&color=blueviolet&style=for-the-badge&label=hot-girls" />
-</p>
+
 
