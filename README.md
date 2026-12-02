@@ -39,4 +39,4 @@ my name is dahlia, i go with lia .
 
 
 
-
+> cho những ai mình unf mà thắc mắc thì o phải mình chán ghét gì đâu ạ mà có thể chỉ là chúng mình không nói chuyện với nhau nhiều nữa, bạn vẫn có thể đến chat với mình bất cứ lúc nào ạa. mình không add những bạn lên game chỉ treo.
