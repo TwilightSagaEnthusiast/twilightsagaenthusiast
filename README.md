@@ -22,7 +22,7 @@
 
 ### of me:
 
-<img align="right" width="180" src="https://i.pinimg.com/1200x/96/5d/63/965d63c846dcab4e9d8c5d9e50d715a9.jpg">
+<img align="right" width="180" src="https://i.pinimg.com/736x/ff/90/ff/ff90ffaaaf8a49fabff1a5e46222faca.jpg">
 
 <p align="center">
 my name is dahlia, i go with lia . 
